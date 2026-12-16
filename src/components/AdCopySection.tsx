@@ -165,12 +165,12 @@ export function AdCopySection({
             </span>
             {clickRank !== undefined && (
               <span className="inline-flex items-center px-1.5 py-0.5 text-[11px] font-medium text-blue-700 bg-blue-50 rounded-sm whitespace-nowrap shrink-0">
-                點擊前5 (#{clickRank})
+                點擊{clickRank}
               </span>
             )}
             {imprRank !== undefined && (
               <span className="inline-flex items-center px-1.5 py-0.5 text-[11px] font-medium text-teal-700 bg-teal-50 rounded-sm whitespace-nowrap shrink-0">
-                曝光前5 (#{imprRank})
+                曝光{imprRank}
               </span>
             )}
           </div>

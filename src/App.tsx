@@ -73,8 +73,16 @@ function loadLocalCustomSample(): AdsDataset | null {
   }
 }
 
+function resolveFallbackSample(): AdsDataset {
+  const localSample = loadLocalCustomSample();
+  if (!localSample) return SAMPLE_ADS_DATASET;
+  const localTime = Date.parse(localSample.lastUpdated || '') || 0;
+  const bundledTime = Date.parse(SAMPLE_ADS_DATASET.lastUpdated || '') || 0;
+  return bundledTime >= localTime ? SAMPLE_ADS_DATASET : localSample;
+}
+
 function loadInitialDataset(): AdsDataset {
-  const fallbackSample = loadLocalCustomSample() ?? SAMPLE_ADS_DATASET;
+  const fallbackSample = resolveFallbackSample();
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (!raw) {
@@ -232,7 +240,7 @@ function loadInitialDataset(): AdsDataset {
 export default function App() {
   const [dataset, setDataset] = useState<AdsDataset>(loadInitialDataset);
   const [defaultSampleDataset, setDefaultSampleDataset] = useState<AdsDataset>(
-    () => loadLocalCustomSample() ?? SAMPLE_ADS_DATASET
+    () => resolveFallbackSample()
   );
   const [hasCustomSample, setHasCustomSample] = useState<boolean>(true);
   const [activeView, setActiveView] = useState<ActiveView>('home');
@@ -253,6 +261,7 @@ export default function App() {
       // Ignore storage quota errors
     }
     setDefaultSampleDataset(snapshot);
+    setDataset(snapshot);
     setHasCustomSample(true);
 
     try {
