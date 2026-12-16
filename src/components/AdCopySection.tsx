@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Search, Upload } from 'lucide-react';
 import type { AdCopyPerformance, SectionKey } from '../types/ads';
+import { formatNumber } from '../utils/formatters';
 
 interface AdCopySectionProps {
   headlines: AdCopyPerformance[];
@@ -40,6 +41,42 @@ export function AdCopySection({
       })),
     [headlines]
   );
+
+  // Top 5 headlines by clicks & top 5 headlines by impressions
+  const { topClicksRankMap, topImpressionsRankMap } = useMemo(() => {
+    const clicksRanked = indexedHeadlines
+      .filter((e) => e.item.clicks > 0)
+      .sort((a, b) => b.item.clicks - a.item.clicks || b.item.impressions - a.item.impressions)
+      .slice(0, 5);
+    const impressionsRanked = indexedHeadlines
+      .filter((e) => e.item.impressions > 0)
+      .sort((a, b) => b.item.impressions - a.item.impressions || b.item.clicks - a.item.clicks)
+      .slice(0, 5);
+
+    const clicksMap = new Map<number, number>();
+    clicksRanked.forEach((e, i) => clicksMap.set(e.originalIdx, i + 1));
+
+    const imprMap = new Map<number, number>();
+    impressionsRanked.forEach((e, i) => imprMap.set(e.originalIdx, i + 1));
+
+    return { topClicksRankMap: clicksMap, topImpressionsRankMap: imprMap };
+  }, [indexedHeadlines]);
+
+  // Single best description (highest clicks, tie-break by impressions, fallback to '最佳' rating)
+  const bestDescriptionIdx = useMemo(() => {
+    if (descriptions.length === 0) return -1;
+    const withMetrics = descriptions
+      .map((item, idx) => ({ item, idx }))
+      .filter((e) => e.item.clicks > 0 || e.item.impressions > 0);
+    if (withMetrics.length > 0) {
+      withMetrics.sort(
+        (a, b) => b.item.clicks - a.item.clicks || b.item.impressions - a.item.impressions
+      );
+      return withMetrics[0].idx;
+    }
+    const ratedBest = descriptions.findIndex((d) => d.rating === '最佳');
+    return ratedBest !== -1 ? ratedBest : 0;
+  }, [descriptions]);
 
   const headlineCategoryCounts = useMemo(() => {
     const counts: Record<string, number> = { all: indexedHeadlines.length };
@@ -105,6 +142,58 @@ export function AdCopySection({
   const filteredCount =
     activeTab === 'headlines' ? filteredHeadlines.length : filteredDescriptions.length;
 
+  const renderHeadlineItem = (item: AdCopyPerformance, originalIdx: number, compact = false) => {
+    const isPreviewing = originalIdx === previewHeadlineIdx;
+    const clickRank = topClicksRankMap.get(originalIdx);
+    const imprRank = topImpressionsRankMap.get(originalIdx);
+
+    return (
+      <li key={`${item.text}-${originalIdx}`}>
+        <button
+          type="button"
+          onClick={() => setPreviewHeadlineIdx(originalIdx)}
+          className={`group w-full text-left ${compact ? 'py-2.5' : 'py-3'} px-2 rounded-lg transition-colors flex flex-wrap sm:flex-nowrap items-center gap-x-3 gap-y-1.5 ${
+            isPreviewing ? 'bg-blue-50/60' : 'hover:bg-slate-50/80'
+          }`}
+        >
+          <span className="text-xs font-mono tabular-nums text-slate-400 w-6 shrink-0">
+            {String(originalIdx + 1).padStart(2, '0')}
+          </span>
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 flex-1 min-w-0">
+            <span className="text-sm font-medium text-slate-900 leading-relaxed">
+              {item.text}
+            </span>
+            {clickRank !== undefined && (
+              <span className="inline-flex items-center px-1.5 py-0.5 text-[11px] font-medium text-blue-700 bg-blue-50 rounded-sm whitespace-nowrap shrink-0">
+                點擊前5 (#{clickRank})
+              </span>
+            )}
+            {imprRank !== undefined && (
+              <span className="inline-flex items-center px-1.5 py-0.5 text-[11px] font-medium text-teal-700 bg-teal-50 rounded-sm whitespace-nowrap shrink-0">
+                曝光前5 (#{imprRank})
+              </span>
+            )}
+          </div>
+          <div className="flex items-center gap-3 shrink-0 ml-auto">
+            <span className="inline-flex items-center gap-3 text-xs font-mono tabular-nums opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-150 whitespace-nowrap">
+              <span className="text-slate-500">
+                點擊 <strong className="font-semibold text-blue-600">{formatNumber(item.clicks)}</strong>
+              </span>
+              <span className="text-slate-500">
+                曝光 <strong className="font-semibold text-slate-800">{formatNumber(item.impressions)}</strong>
+              </span>
+            </span>
+            {isPreviewing && (
+              <span className="text-xs text-blue-600 font-medium shrink-0">
+                預覽中
+              </span>
+            )}
+          </div>
+        </button>
+      </li>
+    );
+  };
+
   return (
     <section aria-label="廣告標題與廣告說明" className="space-y-6">
       {/* Search Ad Preview assembled from headlines and descriptions */}
@@ -114,7 +203,7 @@ export function AdCopySection({
             <div>
               <h2 className="text-base font-semibold text-slate-900">搜尋廣告文案預覽</h2>
               <p className="text-xs text-slate-500 mt-0.5">
-                點擊下方列表中的標題或說明即可即時切換預覽組合
+                點擊下方列表中的標題或說明即可即時切換預覽組合，滑鼠移至項目可檢視點擊與曝光
               </p>
             </div>
             <div className="text-xs text-slate-500 font-mono tabular-nums">
@@ -138,7 +227,7 @@ export function AdCopySection({
         </div>
       )}
 
-      {/* Headlines & Descriptions List (Text Only) */}
+      {/* Headlines & Descriptions List */}
       <div className="bg-white border border-slate-200 rounded-xl p-6">
         <div className="flex flex-col gap-3 pb-4 border-b border-slate-100">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -255,89 +344,61 @@ export function AdCopySection({
                   </span>
                 </div>
                 <ul className="mt-1 divide-y divide-slate-100">
-                  {group.entries.map(({ item, originalIdx }) => {
-                    const isPreviewing = originalIdx === previewHeadlineIdx;
-                    return (
-                      <li key={`${item.text}-${originalIdx}`}>
-                        <button
-                          type="button"
-                          onClick={() => setPreviewHeadlineIdx(originalIdx)}
-                          className={`w-full text-left py-2.5 px-2 rounded-lg transition-colors flex items-baseline gap-3 ${
-                            isPreviewing ? 'bg-blue-50/60' : 'hover:bg-slate-50/80'
-                          }`}
-                        >
-                          <span className="text-xs font-mono tabular-nums text-slate-400 w-6 shrink-0">
-                            {String(originalIdx + 1).padStart(2, '0')}
-                          </span>
-                          <span className="text-sm font-medium text-slate-900 leading-relaxed flex-1">
-                            {item.text}
-                          </span>
-                          {isPreviewing && (
-                            <span className="text-xs text-blue-600 font-medium shrink-0">
-                              預覽中
-                            </span>
-                          )}
-                        </button>
-                      </li>
-                    );
-                  })}
+                  {group.entries.map(({ item, originalIdx }) =>
+                    renderHeadlineItem(item, originalIdx, true)
+                  )}
                 </ul>
               </div>
             ))}
           </div>
         ) : activeTab === 'headlines' ? (
           <ul className="mt-2 divide-y divide-slate-100">
-            {filteredHeadlines.map(({ item, originalIdx }) => {
-              const isPreviewing = originalIdx === previewHeadlineIdx;
-              return (
-                <li key={`${item.text}-${originalIdx}`}>
-                  <button
-                    type="button"
-                    onClick={() => setPreviewHeadlineIdx(originalIdx)}
-                    className={`w-full text-left py-3 px-2 rounded-lg transition-colors flex items-baseline gap-3 ${
-                      isPreviewing ? 'bg-blue-50/60' : 'hover:bg-slate-50/80'
-                    }`}
-                  >
-                    <span className="text-xs font-mono tabular-nums text-slate-400 w-6 shrink-0">
-                      {String(originalIdx + 1).padStart(2, '0')}
-                    </span>
-                    <span className="text-sm font-medium text-slate-900 leading-relaxed flex-1">
-                      {item.text}
-                    </span>
-                    {isPreviewing && (
-                      <span className="text-xs text-blue-600 font-medium shrink-0">
-                        預覽中
-                      </span>
-                    )}
-                  </button>
-                </li>
-              );
-            })}
+            {filteredHeadlines.map(({ item, originalIdx }) =>
+              renderHeadlineItem(item, originalIdx, false)
+            )}
           </ul>
         ) : (
           <ul className="mt-2 divide-y divide-slate-100">
             {filteredDescriptions.map(({ item, originalIdx }) => {
               const isPreviewing = originalIdx === previewDescIdx;
+              const isBest = originalIdx === bestDescriptionIdx;
               return (
                 <li key={`${item.text}-${originalIdx}`}>
                   <button
                     type="button"
                     onClick={() => setPreviewDescIdx(originalIdx)}
-                    className={`w-full text-left py-3 px-2 rounded-lg transition-colors flex items-baseline gap-3 ${
+                    className={`group w-full text-left py-3 px-2 rounded-lg transition-colors flex flex-wrap sm:flex-nowrap items-center gap-x-3 gap-y-1.5 ${
                       isPreviewing ? 'bg-blue-50/60' : 'hover:bg-slate-50/80'
                     }`}
                   >
                     <span className="text-xs font-mono tabular-nums text-slate-400 w-6 shrink-0">
                       {String(originalIdx + 1).padStart(2, '0')}
                     </span>
-                    <span className="text-sm font-medium text-slate-900 leading-relaxed flex-1">
-                      {item.text}
-                    </span>
-                    {isPreviewing && (
-                      <span className="text-xs text-blue-600 font-medium shrink-0">
-                        預覽中
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 flex-1 min-w-0">
+                      <span className="text-sm font-medium text-slate-900 leading-relaxed">
+                        {item.text}
                       </span>
-                    )}
+                      {isBest && (
+                        <span className="inline-flex items-center px-1.5 py-0.5 text-[11px] font-medium text-amber-700 bg-amber-50 rounded-sm whitespace-nowrap shrink-0">
+                          最佳
+                        </span>
+                      )}
+                    </div>
+                    <div className="flex items-center gap-3 shrink-0 ml-auto">
+                      <span className="inline-flex items-center gap-3 text-xs font-mono tabular-nums opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-150 whitespace-nowrap">
+                        <span className="text-slate-500">
+                          點擊 <strong className="font-semibold text-blue-600">{formatNumber(item.clicks)}</strong>
+                        </span>
+                        <span className="text-slate-500">
+                          曝光 <strong className="font-semibold text-slate-800">{formatNumber(item.impressions)}</strong>
+                        </span>
+                      </span>
+                      {isPreviewing && (
+                        <span className="text-xs text-blue-600 font-medium shrink-0">
+                          預覽中
+                        </span>
+                      )}
+                    </div>
                   </button>
                 </li>
               );

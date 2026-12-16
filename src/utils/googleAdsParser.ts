@@ -819,17 +819,17 @@ const CSV_TEMPLATES: Record<SectionKey, { fileName: string; content: string }> =
   headlines: {
     fileName: 'google_ads_廣告標題_範本.csv',
     content: [
-      '廣告標題',
-      '廣告標題範例 1',
-      '廣告標題範例 2',
+      '廣告標題,點擊,曝光',
+      '廣告標題範例 1,420,8500',
+      '廣告標題範例 2,310,6200',
     ].join('\n'),
   },
   descriptions: {
     fileName: 'google_ads_廣告說明_範本.csv',
     content: [
-      '廣告說明',
-      '廣告說明文案範例 1',
-      '廣告說明文案範例 2',
+      '廣告說明,點擊,曝光',
+      '廣告說明文案範例 1,560,11200',
+      '廣告說明文案範例 2,390,8900',
     ].join('\n'),
   },
 };
