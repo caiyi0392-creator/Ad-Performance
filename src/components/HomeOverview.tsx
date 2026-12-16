@@ -97,7 +97,7 @@ export function HomeOverview({
                   value={values[spec.key]}
                   onChange={(e) => onUpdateSpecs({ [spec.key]: e.target.value })}
                   placeholder={spec.placeholder}
-                  className={`w-full bg-transparent text-xl font-semibold tracking-tight text-slate-900 placeholder:text-slate-300 placeholder:font-normal leading-snug focus:outline-none focus:ring-0 border-b border-transparent focus:border-blue-500 pb-0.5 transition-colors ${
+                  className={`w-full bg-transparent text-xl font-semibold tracking-tight text-slate-900 placeholder:text-slate-300 placeholder:font-normal leading-snug focus:outline-none focus:ring-0 border-b border-slate-100 hover:border-slate-300 focus:border-blue-500 pb-0.5 transition-colors ${
                     spec.isMono ? 'font-mono tabular-nums' : ''
                   }`}
                 />

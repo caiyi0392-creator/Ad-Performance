@@ -25,7 +25,20 @@ interface ImportManagerProps {
   focusedSection?: SectionKey | null;
   hasCustomSample?: boolean;
   onApplyParseResults: (results: ParseResult[]) => void;
-  onUpdateMeta: (patch: Partial<Pick<AdsDataset, 'reportTitle' | 'dateRange' | 'currency'>>) => void;
+  onUpdateMeta: (
+    patch: Partial<
+      Pick<
+        AdsDataset,
+        | 'reportTitle'
+        | 'dateRange'
+        | 'currency'
+        | 'campaignGoal'
+        | 'targetScope'
+        | 'budget'
+        | 'campaignDates'
+      >
+    >
+  ) => void;
   onSetAsSample: () => Promise<{ savedToServer: boolean }>;
   onResetToSample: () => void;
   onClearAll: () => void;
@@ -466,7 +479,7 @@ export function ImportManager({
         <div className="pb-4 border-b border-slate-100">
           <h2 className="text-base font-semibold text-slate-900">報表基本設定與資料管理</h2>
           <p className="text-xs text-slate-500 mt-0.5">
-            自訂報表標題、統計區間與幣別，或匯出備份檔供跨裝置使用
+            自訂報表名稱、統計區間、幣別與廣告投放基本設定，或匯出備份檔供跨裝置使用
           </p>
         </div>
 
@@ -514,6 +527,67 @@ export function ImportManager({
               <option value="¥">¥（日圓／人民幣）</option>
               <option value="€">€（歐元）</option>
             </select>
+          </div>
+        </div>
+
+        <div className="mt-5 pt-5 border-t border-slate-100">
+          <h3 className="text-xs font-semibold text-slate-800 mb-3">廣告投放基本設定</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label htmlFor="report-goal" className="block text-xs font-medium text-slate-700 mb-1.5">
+                廣告目標
+              </label>
+              <input
+                id="report-goal"
+                type="text"
+                value={dataset.campaignGoal ?? ''}
+                onChange={(e) => onUpdateMeta({ campaignGoal: e.target.value })}
+                placeholder="例如：增加點擊&曝光"
+                className="w-full px-3 py-2 text-xs bg-white border border-slate-200 rounded-lg text-slate-900 focus:outline-none focus:border-blue-500"
+              />
+            </div>
+
+            <div>
+              <label htmlFor="report-scope" className="block text-xs font-medium text-slate-700 mb-1.5">
+                範圍設定&語言
+              </label>
+              <input
+                id="report-scope"
+                type="text"
+                value={dataset.targetScope ?? ''}
+                onChange={(e) => onUpdateMeta({ targetScope: e.target.value })}
+                placeholder="例如：全世界/英文、繁體中文、簡體中文"
+                className="w-full px-3 py-2 text-xs bg-white border border-slate-200 rounded-lg text-slate-900 focus:outline-none focus:border-blue-500"
+              />
+            </div>
+
+            <div>
+              <label htmlFor="report-budget" className="block text-xs font-medium text-slate-700 mb-1.5">
+                金額預算
+              </label>
+              <input
+                id="report-budget"
+                type="text"
+                value={dataset.budget ?? ''}
+                onChange={(e) => onUpdateMeta({ budget: e.target.value })}
+                placeholder="例如：150"
+                className="w-full px-3 py-2 text-xs font-mono bg-white border border-slate-200 rounded-lg text-slate-900 focus:outline-none focus:border-blue-500"
+              />
+            </div>
+
+            <div>
+              <label htmlFor="report-dates" className="block text-xs font-medium text-slate-700 mb-1.5">
+                投放日期
+              </label>
+              <input
+                id="report-dates"
+                type="text"
+                value={dataset.campaignDates ?? ''}
+                onChange={(e) => onUpdateMeta({ campaignDates: e.target.value })}
+                placeholder="例如：12/11(五)–12/15(二)"
+                className="w-full px-3 py-2 text-xs font-mono bg-white border border-slate-200 rounded-lg text-slate-900 focus:outline-none focus:border-blue-500"
+              />
+            </div>
           </div>
         </div>
 
