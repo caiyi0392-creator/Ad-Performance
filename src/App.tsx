@@ -33,6 +33,7 @@ const AUDIENCE_SWAP_ROW5_ENTREPRENEUR_V2_KEY = 'admetrics_audience_swap_row5_ent
 const AUDIENCE_SWAP_SEARCH_ENTREPRENEUR_V2_KEY = 'admetrics_audience_swap_search_entrepreneur_v2';
 const BUDGET_150_REVISION_KEY = 'admetrics_budget_150_v1';
 const AUDIENCE_SEGMENTS_OTHER_REVISION_KEY = 'admetrics_audience_segments_other_v1';
+const DATE_RANGE_DEC15_REVISION_KEY = 'admetrics_date_range_dec15_v1';
 
 const NAV_ITEMS: { id: ActiveView; label: string; icon: typeof BarChart3 }[] = [
   { id: 'home', label: '基本設定', icon: SlidersHorizontal },
@@ -234,9 +235,16 @@ function loadInitialDataset(): AdsDataset {
       if (shouldApplyBudget150) {
         window.localStorage.setItem(BUDGET_150_REVISION_KEY, 'applied');
       }
+      const shouldApplyDateRangeDec15 = !window.localStorage.getItem(DATE_RANGE_DEC15_REVISION_KEY);
+      if (shouldApplyDateRangeDec15) {
+        window.localStorage.setItem(DATE_RANGE_DEC15_REVISION_KEY, 'applied');
+      }
       return {
         ...parsed,
         reportTitle: cleanedTitle,
+        dateRange: shouldApplyDateRangeDec15
+          ? '2026年12月10日 - 2026年12月15日'
+          : parsed.dateRange,
         campaignGoal: parsed.campaignGoal ?? SAMPLE_ADS_DATASET.campaignGoal ?? '',
         targetScope: parsed.targetScope ?? SAMPLE_ADS_DATASET.targetScope ?? '',
         budget: shouldApplyBudget150
