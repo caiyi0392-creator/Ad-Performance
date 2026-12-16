@@ -31,6 +31,7 @@ const AUDIENCE_SWAP_REVISION_KEY = 'admetrics_audience_swap_row5_v1';
 const AUDIENCE_SWAP_SEARCH_ENTREPRENEUR_KEY = 'admetrics_audience_swap_search_entrepreneur_v1';
 const AUDIENCE_SWAP_ROW5_ENTREPRENEUR_V2_KEY = 'admetrics_audience_swap_row5_entrepreneur_v2';
 const AUDIENCE_SWAP_SEARCH_ENTREPRENEUR_V2_KEY = 'admetrics_audience_swap_search_entrepreneur_v2';
+const BUDGET_150_REVISION_KEY = 'admetrics_budget_150_v1';
 
 const NAV_ITEMS: { id: ActiveView; label: string; icon: typeof BarChart3 }[] = [
   { id: 'home', label: '基本設定', icon: SlidersHorizontal },
@@ -49,8 +50,11 @@ function loadLocalCustomSample(): AdsDataset | null {
     if (!raw) return null;
     const parsed = JSON.parse(raw) as AdsDataset;
     if (parsed && Array.isArray(parsed.daily) && Array.isArray(parsed.channels)) {
+      const fixBudget =
+        !window.localStorage.getItem(BUDGET_150_REVISION_KEY) || parsed.budget === '50';
       return {
         ...parsed,
+        budget: fixBudget ? '150' : parsed.budget,
         audiencePerformance: Array.isArray(parsed.audiencePerformance)
           ? parsed.audiencePerformance
           : [],
@@ -196,12 +200,18 @@ function loadInitialDataset(): AdsDataset {
           lastUpdated: new Date().toISOString(),
         };
       }
+      const shouldApplyBudget150 = !window.localStorage.getItem(BUDGET_150_REVISION_KEY);
+      if (shouldApplyBudget150) {
+        window.localStorage.setItem(BUDGET_150_REVISION_KEY, 'applied');
+      }
       return {
         ...parsed,
         reportTitle: cleanedTitle,
         campaignGoal: parsed.campaignGoal ?? SAMPLE_ADS_DATASET.campaignGoal ?? '',
         targetScope: parsed.targetScope ?? SAMPLE_ADS_DATASET.targetScope ?? '',
-        budget: parsed.budget ?? SAMPLE_ADS_DATASET.budget ?? '',
+        budget: shouldApplyBudget150
+          ? '150'
+          : (parsed.budget ?? SAMPLE_ADS_DATASET.budget ?? ''),
         campaignDates: parsed.campaignDates ?? SAMPLE_ADS_DATASET.campaignDates ?? '',
         audiencePerformance: resolvedPerformance,
         audienceSegments: resolvedSegments,
