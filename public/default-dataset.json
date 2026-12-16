@@ -1,9 +1,13 @@
 {
   "reportTitle": "Google Ads 廣告成效報表",
-  "dateRange": "2026年12月10日 - 2026年12月15日",
+  "dateRange": "2026年12月10日 - 2026年12月16日",
   "currency": "NT$",
+  "campaignGoal": "增加點擊&曝光",
+  "targetScope": "全世界/英文、繁體中文、簡體中文",
+  "budget": "150",
+  "campaignDates": "12/11(五)–12/15(二)",
   "isSample": true,
-  "lastUpdated": "2026-12-16T11:26:31.593Z",
+  "lastUpdated": "2026-12-16T15:45:37.735Z",
   "sectionUpdatedAt": {
     "overview": "2026-12-16T03:04:28.566Z",
     "channels": "2026-12-16T02:57:11.873Z",
@@ -12,7 +16,9 @@
     "audienceSegments": "2026-12-16T03:30:00.860Z",
     "audiencePerformance": "2026-12-16T03:58:23.728Z",
     "age": "2026-12-16T03:25:05.433Z",
-    "gender": "2026-12-16T03:30:07.642Z"
+    "gender": "2026-12-16T03:30:07.642Z",
+    "headlines": "2026-12-16T15:32:01.927Z",
+    "descriptions": "2026-12-16T15:32:07.308Z"
   },
   "daily": [
     {
@@ -1288,219 +1294,150 @@
   ],
   "headlines": [
     {
-      "text": "逢甲大學全球行銷碩士班",
+      "text": "逢甲全球行銷碩士 產學共創",
       "type": "headline",
-      "clicks": 2480,
-      "impressions": 32600,
-      "ctr": 7.61,
-      "cost": 38440,
-      "avgCpc": 15.5,
-      "rating": "最佳",
-      "category": "品牌識別與核心定位"
-    },
-    {
-      "text": "逢甲全球行銷碩士｜產學共創",
-      "type": "headline",
-      "clicks": 2140,
-      "impressions": 29300,
-      "ctr": 7.3,
-      "cost": 32528,
-      "avgCpc": 15.2,
-      "rating": "最佳",
-      "category": "品牌識別與核心定位"
-    },
-    {
-      "text": "Global Marketing 全球行銷碩士",
-      "type": "headline",
-      "clicks": 1620,
-      "impressions": 24900,
-      "ctr": 6.51,
-      "cost": 24462,
-      "avgCpc": 15.1,
-      "rating": "良好",
-      "category": "品牌識別與核心定位"
-    },
-    {
-      "text": "高階經理人親授｜解鎖行銷密碼",
-      "type": "headline",
-      "clicks": 1985,
-      "impressions": 27950,
-      "ctr": 7.1,
-      "cost": 29974,
-      "avgCpc": 15.1,
-      "rating": "最佳",
-      "category": "實戰教學與產學特色"
-    },
-    {
-      "text": "學行銷不只理論，更要動手解題",
-      "type": "headline",
-      "clicks": 1840,
-      "impressions": 26660,
-      "ctr": 6.9,
-      "cost": 27600,
-      "avgCpc": 15,
-      "rating": "最佳",
-      "category": "實戰教學與產學特色"
-    },
-    {
-      "text": "企業×師資×學生共創行銷新解方",
-      "type": "headline",
-      "clicks": 1520,
-      "impressions": 23750,
-      "ctr": 6.4,
-      "cost": 22648,
-      "avgCpc": 14.9,
-      "rating": "良好",
-      "category": "實戰教學與產學特色"
-    },
-    {
-      "text": "把企業真實案例變你的實戰履歷",
-      "type": "headline",
-      "clicks": 1790,
-      "impressions": 25570,
-      "ctr": 7,
-      "cost": 27208,
-      "avgCpc": 15.2,
-      "rating": "最佳",
-      "category": "實戰教學與產學特色"
-    },
-    {
-      "text": "打造具識別度的產學共學平台",
-      "type": "headline",
-      "clicks": 1180,
-      "impressions": 20340,
-      "ctr": 5.8,
-      "cost": 17346,
-      "avgCpc": 14.7,
-      "rating": "良好",
-      "category": "實戰教學與產學特色"
-    },
-    {
-      "text": "從品牌定位到溝通，直擊第一線",
-      "type": "headline",
-      "clicks": 1340,
-      "impressions": 21960,
-      "ctr": 6.1,
-      "cost": 19966,
-      "avgCpc": 14.9,
-      "rating": "良好",
-      "category": "實戰教學與產學特色"
-    },
-    {
-      "text": "逢甲×英國Essex大學1+1雙聯",
-      "type": "headline",
-      "clicks": 2210,
-      "impressions": 29460,
-      "ctr": 7.5,
-      "cost": 34476,
-      "avgCpc": 15.6,
-      "rating": "最佳",
-      "category": "國際視野與雙聯優勢"
-    },
-    {
-      "text": "培養具備全球移動力的行銷人才",
-      "type": "headline",
-      "clicks": 1460,
-      "impressions": 23170,
-      "ctr": 6.3,
-      "cost": 21754,
-      "avgCpc": 14.9,
-      "rating": "良好",
-      "category": "國際視野與雙聯優勢"
+      "clicks": 178,
+      "impressions": 1045,
+      "ctr": 17.03,
+      "cost": 12.65,
+      "avgCpc": 0.07
     },
     {
       "text": "接軌國際舞台，拓展全球行銷力",
       "type": "headline",
-      "clicks": 1295,
-      "impressions": 21230,
-      "ctr": 6.1,
-      "cost": 19166,
-      "avgCpc": 14.8,
-      "rating": "良好",
-      "category": "國際視野與雙聯優勢"
-    },
-    {
-      "text": "走訪奧美與Apple，洞察頂尖品牌",
-      "type": "headline",
-      "clicks": 2065,
-      "impressions": 28280,
-      "ctr": 7.3,
-      "cost": 31595,
-      "avgCpc": 15.3,
-      "rating": "最佳",
-      "category": "標竿參訪與跨界體驗"
-    },
-    {
-      "text": "當文化成為商品｜挖掘品牌DNA",
-      "type": "headline",
-      "clicks": 1240,
-      "impressions": 20660,
-      "ctr": 6,
-      "cost": 18228,
-      "avgCpc": 14.7,
-      "rating": "良好",
-      "category": "標竿參訪與跨界體驗"
+      "clicks": 123,
+      "impressions": 1056,
+      "ctr": 11.65,
+      "cost": 9.69,
+      "avgCpc": 0.08
     },
     {
       "text": "跨界美學與文創，激發創意火花",
       "type": "headline",
-      "clicks": 965,
-      "impressions": 18200,
-      "ctr": 5.3,
-      "cost": 13993,
-      "avgCpc": 14.5,
-      "rating": "低",
-      "category": "標竿參訪與跨界體驗"
+      "clicks": 101,
+      "impressions": 823,
+      "ctr": 12.27,
+      "cost": 14.45,
+      "avgCpc": 0.14
+    },
+    {
+      "text": "培養具備全球移動力的行銷人才",
+      "type": "headline",
+      "clicks": 67,
+      "impressions": 2465,
+      "ctr": 2.72,
+      "cost": 93.35,
+      "avgCpc": 1.39
+    },
+    {
+      "text": "把企業真實案例變你的實戰履歷",
+      "type": "headline",
+      "clicks": 26,
+      "impressions": 265,
+      "ctr": 9.81,
+      "cost": 4.19,
+      "avgCpc": 0.16
+    },
+    {
+      "text": "逢甲大學全球行銷碩士班",
+      "type": "headline",
+      "clicks": 23,
+      "impressions": 350,
+      "ctr": 6.57,
+      "cost": 11.32,
+      "avgCpc": 0.49
+    },
+    {
+      "text": "從品牌定位到溝通，直擊第一線",
+      "type": "headline",
+      "clicks": 10,
+      "impressions": 84,
+      "ctr": 11.9,
+      "cost": 0.74,
+      "avgCpc": 0.07
+    },
+    {
+      "text": "高階經理人親授 解鎖行銷密碼",
+      "type": "headline",
+      "clicks": 7,
+      "impressions": 73,
+      "ctr": 9.59,
+      "cost": 1.01,
+      "avgCpc": 0.14
+    },
+    {
+      "text": "走訪奧美與Apple，洞察頂尖品牌",
+      "type": "headline",
+      "clicks": 5,
+      "impressions": 39,
+      "ctr": 12.82,
+      "cost": 0.72,
+      "avgCpc": 0.14
+    },
+    {
+      "text": "企業×師資×學生共創行銷新解方",
+      "type": "headline",
+      "clicks": 5,
+      "impressions": 35,
+      "ctr": 14.29,
+      "cost": 0.75,
+      "avgCpc": 0.15
+    },
+    {
+      "text": "打造具識別度的產學共學平台",
+      "type": "headline",
+      "clicks": 4,
+      "impressions": 17,
+      "ctr": 23.53,
+      "cost": 0.69,
+      "avgCpc": 0.17
+    },
+    {
+      "text": "Global Marketing 全球行銷碩士",
+      "type": "headline",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 20,
+      "cost": 0.05,
+      "avgCpc": 0.05
     }
   ],
   "descriptions": [
     {
-      "text": "由總經理、高階經理人與教師攜手打造，透過解決企業真實行銷問題，培養你的全球職場能耐",
-      "type": "description",
-      "clicks": 5240,
-      "impressions": 74850,
-      "ctr": 7,
-      "cost": 79648,
-      "avgCpc": 15.2,
-      "rating": "最佳",
-      "category": "實戰教學與產學特色"
-    },
-    {
-      "text": "逢甲行銷攜手英國Essex大學1+1國際雙聯，結合本土洞察與國際視野，解鎖全球移動就業力",
-      "type": "description",
-      "clicks": 4680,
-      "impressions": 67820,
-      "ctr": 6.9,
-      "cost": 72072,
-      "avgCpc": 15.4,
-      "rating": "最佳",
-      "category": "國際視野與雙聯優勢"
-    },
-    {
       "text": "走訪奧美、Apple與奇美博物館，從標竿企業與文創美學體驗中，深度挖掘品牌定位與行銷DNA",
       "type": "description",
-      "clicks": 3890,
-      "impressions": 59840,
-      "ctr": 6.5,
-      "cost": 58739,
-      "avgCpc": 15.1,
-      "rating": "最佳",
-      "category": "標竿參訪與跨界體驗"
+      "clicks": 343,
+      "impressions": 2556,
+      "ctr": 13.42,
+      "cost": 26.95,
+      "avgCpc": 0.08
     },
     {
       "text": "學行銷不只學理論，更要動手做！企業、師資與學生三方共創，為你解開真正管用的行銷密碼",
       "type": "description",
-      "clicks": 3120,
-      "impressions": 51140,
-      "ctr": 6.1,
-      "cost": 46488,
-      "avgCpc": 14.9,
-      "rating": "良好",
-      "category": "實戰教學與產學特色"
+      "clicks": 86,
+      "impressions": 2610,
+      "ctr": 3.3,
+      "cost": 104.69,
+      "avgCpc": 1.22
+    },
+    {
+      "text": "由總經理、高階經理人與教師攜手打造，透過解決企業真實行銷問題，培養你的全球職場能耐",
+      "type": "description",
+      "clicks": 24,
+      "impressions": 217,
+      "ctr": 11.06,
+      "cost": 4,
+      "avgCpc": 0.17
+    },
+    {
+      "text": "逢甲行銷攜手英國Essex大學1+1國際雙聯，結合本土洞察與國際視野，解鎖全球移動就業力",
+      "type": "description",
+      "clicks": 7,
+      "impressions": 72,
+      "ctr": 9.72,
+      "cost": 1.29,
+      "avgCpc": 0.18
     }
-  ],
-  "campaignGoal": "增加點擊&曝光",
-  "targetScope": "全世界/英文、繁體中文、簡體中文",
-  "budget": "150",
-  "campaignDates": "12/11(五)–12/15(二)"
+  ]
 }
