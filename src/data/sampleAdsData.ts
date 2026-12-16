@@ -1,3 +1,4 @@
+import defaultDatasetJson from './defaultDataset.json';
 import type { AdsDataset, DayOfWeek, SectionMeta } from '../types/ads';
 
 export const DAYS_ORDER: DayOfWeek[] = ['週一', '週二', '週三', '週四', '週五', '週六', '週日'];
@@ -93,4 +94,10 @@ export const EMPTY_ADS_DATASET: AdsDataset = {
   keywords: [],
   headlines: [],
   descriptions: [],
+};
+
+export const SAMPLE_ADS_DATASET: AdsDataset = {
+  ...EMPTY_ADS_DATASET,
+  ...(defaultDatasetJson as AdsDataset),
+  isSample: true,
 };

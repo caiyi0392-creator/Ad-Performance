@@ -9,8 +9,10 @@ const IS_PROD = process.env.NODE_ENV === 'production';
 const WORKSPACE_ROOT = process.cwd();
 const PUBLIC_DIR = path.resolve(WORKSPACE_ROOT, 'public');
 const DIST_DIR = path.resolve(WORKSPACE_ROOT, 'dist');
+const SRC_DATA_DIR = path.resolve(WORKSPACE_ROOT, 'src', 'data');
 const PUBLIC_DATASET_PATH = path.resolve(PUBLIC_DIR, 'default-dataset.json');
 const DIST_DATASET_PATH = path.resolve(DIST_DIR, 'default-dataset.json');
+const SRC_DATASET_PATH = path.resolve(SRC_DATA_DIR, 'defaultDataset.json');
 
 const ALLOWED_SECTION_KEYS = new Set([
   'overview',
@@ -84,6 +86,10 @@ function sanitizeAdsDataset(input: unknown): Record<string, unknown> | null {
     reportTitle: asString(input.reportTitle, 'Google Ads 廣告成效報表', 200),
     dateRange: asString(input.dateRange, '未設定日期區間', 120),
     currency: asString(input.currency, 'NT$', 16),
+    campaignGoal: asString(input.campaignGoal, '', 200),
+    targetScope: asString(input.targetScope, '', 200),
+    budget: asString(input.budget, '', 100),
+    campaignDates: asString(input.campaignDates, '', 120),
     isSample: true,
     lastUpdated: asString(input.lastUpdated, new Date().toISOString(), 64),
     sectionUpdatedAt,
@@ -259,8 +265,12 @@ async function startServer() {
 
     try {
       fs.mkdirSync(PUBLIC_DIR, { recursive: true });
-      const payload = JSON.stringify(sanitized, null, 2);
+      const payload = JSON.stringify(sanitized, null, 2) + '\n';
       fs.writeFileSync(PUBLIC_DATASET_PATH, payload, 'utf-8');
+
+      if (fs.existsSync(SRC_DATA_DIR) && SRC_DATASET_PATH.startsWith(SRC_DATA_DIR + path.sep)) {
+        fs.writeFileSync(SRC_DATASET_PATH, payload, 'utf-8');
+      }
 
       if (fs.existsSync(DIST_DIR) && DIST_DATASET_PATH.startsWith(DIST_DIR + path.sep)) {
         fs.writeFileSync(DIST_DATASET_PATH, payload, 'utf-8');

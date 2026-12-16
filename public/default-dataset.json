@@ -1,0 +1,1506 @@
+{
+  "reportTitle": "Google Ads 廣告成效報表",
+  "dateRange": "2026年12月10日 - 2026年12月15日",
+  "currency": "NT$",
+  "isSample": true,
+  "lastUpdated": "2026-12-16T11:26:31.593Z",
+  "sectionUpdatedAt": {
+    "overview": "2026-12-16T03:04:28.566Z",
+    "channels": "2026-12-16T02:57:11.873Z",
+    "devices": "2026-12-16T02:57:15.974Z",
+    "schedule": "2026-12-16T02:57:21.272Z",
+    "audienceSegments": "2026-12-16T03:30:00.860Z",
+    "audiencePerformance": "2026-12-16T03:58:23.728Z",
+    "age": "2026-12-16T03:25:05.433Z",
+    "gender": "2026-12-16T03:30:07.642Z"
+  },
+  "daily": [
+    {
+      "date": "2026年12月10日週四",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "date": "2026年12月11日週五",
+      "clicks": 60,
+      "impressions": 2395,
+      "ctr": 2.51,
+      "cost": 102.37,
+      "avgCpc": 1.71
+    },
+    {
+      "date": "2026年12月12日週六",
+      "clicks": 132,
+      "impressions": 1305,
+      "ctr": 10.11,
+      "cost": 11.92,
+      "avgCpc": 0.09
+    },
+    {
+      "date": "2026年12月13日週日",
+      "clicks": 204,
+      "impressions": 1259,
+      "ctr": 16.2,
+      "cost": 12.72,
+      "avgCpc": 0.06
+    },
+    {
+      "date": "2026年12月14日週一",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "date": "2026年12月15日週二",
+      "clicks": 157,
+      "impressions": 1339,
+      "ctr": 11.73,
+      "cost": 23,
+      "avgCpc": 0.15
+    }
+  ],
+  "channels": [
+    {
+      "channel": "YouTube",
+      "clicks": 396,
+      "impressions": 4959,
+      "ctr": 7.99,
+      "cost": 127.02,
+      "avgCpc": 0.32,
+      "interactions": 396
+    },
+    {
+      "channel": "Google 多媒體廣告聯播網",
+      "clicks": 157,
+      "impressions": 1338,
+      "ctr": 11.73,
+      "cost": 23,
+      "avgCpc": 0.15,
+      "interactions": 157
+    },
+    {
+      "channel": "地圖",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0,
+      "interactions": 0
+    },
+    {
+      "channel": "Discover",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0,
+      "interactions": 0
+    },
+    {
+      "channel": "搜尋夥伴",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0,
+      "interactions": 0
+    },
+    {
+      "channel": "Gmail",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0,
+      "interactions": 0
+    },
+    {
+      "channel": "Google 搜尋",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0,
+      "interactions": 0
+    }
+  ],
+  "devices": [
+    {
+      "device": "行動裝置",
+      "clicks": 540,
+      "impressions": 5642,
+      "ctr": 9.57,
+      "cost": 134.04,
+      "avgCpc": 0.25
+    },
+    {
+      "device": "電腦",
+      "clicks": 8,
+      "impressions": 479,
+      "ctr": 1.67,
+      "cost": 14.05,
+      "avgCpc": 1.76
+    },
+    {
+      "device": "平板電腦",
+      "clicks": 5,
+      "impressions": 174,
+      "ctr": 2.87,
+      "cost": 1.92,
+      "avgCpc": 0.38
+    },
+    {
+      "device": "電視螢幕",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    }
+  ],
+  "schedule": [
+    {
+      "day": "週二",
+      "hour": 13,
+      "clicks": 2,
+      "impressions": 8,
+      "ctr": 25,
+      "cost": 0.32,
+      "avgCpc": 0.16
+    },
+    {
+      "day": "週二",
+      "hour": 18,
+      "clicks": 22,
+      "impressions": 136,
+      "ctr": 16.18,
+      "cost": 3.61,
+      "avgCpc": 0.16
+    },
+    {
+      "day": "週二",
+      "hour": 21,
+      "clicks": 20,
+      "impressions": 160,
+      "ctr": 12.5,
+      "cost": 2.89,
+      "avgCpc": 0.14
+    },
+    {
+      "day": "週二",
+      "hour": 23,
+      "clicks": 13,
+      "impressions": 110,
+      "ctr": 11.82,
+      "cost": 2.03,
+      "avgCpc": 0.16
+    },
+    {
+      "day": "週日",
+      "hour": 3,
+      "clicks": 16,
+      "impressions": 69,
+      "ctr": 23.19,
+      "cost": 0.94,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週日",
+      "hour": 8,
+      "clicks": 4,
+      "impressions": 21,
+      "ctr": 19.05,
+      "cost": 0.25,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週日",
+      "hour": 9,
+      "clicks": 4,
+      "impressions": 27,
+      "ctr": 14.81,
+      "cost": 0.22,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週日",
+      "hour": 13,
+      "clicks": 40,
+      "impressions": 206,
+      "ctr": 19.42,
+      "cost": 2.44,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週六",
+      "hour": 2,
+      "clicks": 5,
+      "impressions": 47,
+      "ctr": 10.64,
+      "cost": 0.46,
+      "avgCpc": 0.09
+    },
+    {
+      "day": "週六",
+      "hour": 3,
+      "clicks": 5,
+      "impressions": 90,
+      "ctr": 5.56,
+      "cost": 0.29,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週六",
+      "hour": 5,
+      "clicks": 1,
+      "impressions": 46,
+      "ctr": 2.17,
+      "cost": 0.03,
+      "avgCpc": 0.03
+    },
+    {
+      "day": "週六",
+      "hour": 16,
+      "clicks": 4,
+      "impressions": 43,
+      "ctr": 9.3,
+      "cost": 0.24,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週二",
+      "hour": 15,
+      "clicks": 6,
+      "impressions": 55,
+      "ctr": 10.91,
+      "cost": 0.76,
+      "avgCpc": 0.13
+    },
+    {
+      "day": "週日",
+      "hour": 2,
+      "clicks": 9,
+      "impressions": 81,
+      "ctr": 11.11,
+      "cost": 0.54,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週日",
+      "hour": 5,
+      "clicks": 2,
+      "impressions": 12,
+      "ctr": 16.67,
+      "cost": 0.1,
+      "avgCpc": 0.05
+    },
+    {
+      "day": "週日",
+      "hour": 14,
+      "clicks": 34,
+      "impressions": 153,
+      "ctr": 22.22,
+      "cost": 1.73,
+      "avgCpc": 0.05
+    },
+    {
+      "day": "週日",
+      "hour": 15,
+      "clicks": 16,
+      "impressions": 76,
+      "ctr": 21.05,
+      "cost": 0.81,
+      "avgCpc": 0.05
+    },
+    {
+      "day": "週六",
+      "hour": 0,
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "day": "週六",
+      "hour": 4,
+      "clicks": 3,
+      "impressions": 61,
+      "ctr": 4.92,
+      "cost": 0.33,
+      "avgCpc": 0.11
+    },
+    {
+      "day": "週六",
+      "hour": 11,
+      "clicks": 11,
+      "impressions": 112,
+      "ctr": 9.82,
+      "cost": 1.3,
+      "avgCpc": 0.12
+    },
+    {
+      "day": "週六",
+      "hour": 18,
+      "clicks": 2,
+      "impressions": 7,
+      "ctr": 28.57,
+      "cost": 0.14,
+      "avgCpc": 0.07
+    },
+    {
+      "day": "週六",
+      "hour": 21,
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "cost": 0.07,
+      "avgCpc": 0.07
+    },
+    {
+      "day": "週五",
+      "hour": 0,
+      "clicks": 60,
+      "impressions": 2395,
+      "ctr": 2.51,
+      "cost": 102.37,
+      "avgCpc": 1.71
+    },
+    {
+      "day": "週二",
+      "hour": 12,
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "day": "週二",
+      "hour": 19,
+      "clicks": 15,
+      "impressions": 179,
+      "ctr": 8.38,
+      "cost": 2.4,
+      "avgCpc": 0.16
+    },
+    {
+      "day": "週日",
+      "hour": 1,
+      "clicks": 25,
+      "impressions": 158,
+      "ctr": 15.82,
+      "cost": 1.64,
+      "avgCpc": 0.07
+    },
+    {
+      "day": "週日",
+      "hour": 4,
+      "clicks": 1,
+      "impressions": 14,
+      "ctr": 7.14,
+      "cost": 0.06,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週日",
+      "hour": 6,
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "day": "週日",
+      "hour": 7,
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 14.29,
+      "cost": 0.11,
+      "avgCpc": 0.05
+    },
+    {
+      "day": "週日",
+      "hour": 11,
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "day": "週日",
+      "hour": 16,
+      "clicks": 3,
+      "impressions": 14,
+      "ctr": 21.43,
+      "cost": 0.17,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週日",
+      "hour": 17,
+      "clicks": 2,
+      "impressions": 4,
+      "ctr": 50,
+      "cost": 0.11,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週六",
+      "hour": 7,
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "day": "週六",
+      "hour": 8,
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 25,
+      "cost": 0.14,
+      "avgCpc": 0.14
+    },
+    {
+      "day": "週六",
+      "hour": 15,
+      "clicks": 2,
+      "impressions": 21,
+      "ctr": 9.52,
+      "cost": 0.1,
+      "avgCpc": 0.05
+    },
+    {
+      "day": "週二",
+      "hour": 14,
+      "clicks": 6,
+      "impressions": 52,
+      "ctr": 11.54,
+      "cost": 0.68,
+      "avgCpc": 0.11
+    },
+    {
+      "day": "週二",
+      "hour": 16,
+      "clicks": 2,
+      "impressions": 53,
+      "ctr": 3.77,
+      "cost": 0.28,
+      "avgCpc": 0.14
+    },
+    {
+      "day": "週二",
+      "hour": 17,
+      "clicks": 11,
+      "impressions": 91,
+      "ctr": 12.09,
+      "cost": 1.61,
+      "avgCpc": 0.15
+    },
+    {
+      "day": "週二",
+      "hour": 20,
+      "clicks": 51,
+      "impressions": 412,
+      "ctr": 12.38,
+      "cost": 7.12,
+      "avgCpc": 0.14
+    },
+    {
+      "day": "週二",
+      "hour": 22,
+      "clicks": 9,
+      "impressions": 82,
+      "ctr": 10.98,
+      "cost": 1.31,
+      "avgCpc": 0.15
+    },
+    {
+      "day": "週日",
+      "hour": 0,
+      "clicks": 38,
+      "impressions": 347,
+      "ctr": 10.95,
+      "cost": 3.18,
+      "avgCpc": 0.08
+    },
+    {
+      "day": "週日",
+      "hour": 10,
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "day": "週日",
+      "hour": 12,
+      "clicks": 8,
+      "impressions": 51,
+      "ctr": 15.69,
+      "cost": 0.42,
+      "avgCpc": 0.05
+    },
+    {
+      "day": "週六",
+      "hour": 1,
+      "clicks": 10,
+      "impressions": 110,
+      "ctr": 9.09,
+      "cost": 0.56,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週六",
+      "hour": 6,
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "day": "週六",
+      "hour": 9,
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 5.88,
+      "cost": 0.1,
+      "avgCpc": 0.1
+    },
+    {
+      "day": "週六",
+      "hour": 10,
+      "clicks": 2,
+      "impressions": 66,
+      "ctr": 3.03,
+      "cost": 0.17,
+      "avgCpc": 0.09
+    },
+    {
+      "day": "週六",
+      "hour": 12,
+      "clicks": 35,
+      "impressions": 282,
+      "ctr": 12.41,
+      "cost": 3.52,
+      "avgCpc": 0.1
+    },
+    {
+      "day": "週六",
+      "hour": 13,
+      "clicks": 35,
+      "impressions": 277,
+      "ctr": 12.64,
+      "cost": 3.44,
+      "avgCpc": 0.1
+    },
+    {
+      "day": "週六",
+      "hour": 14,
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 6.67,
+      "cost": 0.06,
+      "avgCpc": 0.06
+    },
+    {
+      "day": "週六",
+      "hour": 17,
+      "clicks": 13,
+      "impressions": 86,
+      "ctr": 15.12,
+      "cost": 0.95,
+      "avgCpc": 0.07
+    }
+  ],
+  "gender": [
+    {
+      "gender": "男性",
+      "clicks": 341,
+      "impressions": 3625,
+      "ctr": 9.41,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "gender": "女性",
+      "clicks": 192,
+      "impressions": 2324,
+      "ctr": 8.26,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "gender": "未知",
+      "clicks": 20,
+      "impressions": 349,
+      "ctr": 5.73,
+      "cost": 0,
+      "avgCpc": 0
+    }
+  ],
+  "age": [
+    {
+      "ageRange": "18–24",
+      "clicks": 112,
+      "impressions": 1217,
+      "ctr": 9.2,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "ageRange": "25–34",
+      "clicks": 229,
+      "impressions": 2417,
+      "ctr": 9.47,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "ageRange": "35–44",
+      "clicks": 81,
+      "impressions": 1166,
+      "ctr": 6.95,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "ageRange": "45–54",
+      "clicks": 40,
+      "impressions": 473,
+      "ctr": 8.46,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "ageRange": "55–64",
+      "clicks": 36,
+      "impressions": 342,
+      "ctr": 10.53,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "ageRange": "65+",
+      "clicks": 33,
+      "impressions": 332,
+      "ctr": 9.94,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "ageRange": "未知",
+      "clicks": 22,
+      "impressions": 351,
+      "ctr": 6.27,
+      "cost": 0,
+      "avgCpc": 0
+    }
+  ],
+  "audiencePerformance": [
+    {
+      "segment": "行銷研究所意願者(目標對象)",
+      "clicks": 370,
+      "impressions": 4757,
+      "ctr": 7.78,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "segment": "拓展廣告群組合最佳化指定目標",
+      "clicks": 183,
+      "impressions": 1540,
+      "ctr": 11.88,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "segment": "其他",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    }
+  ],
+  "audienceSegments": [
+    {
+      "segment": "商業服務",
+      "clicks": 276,
+      "impressions": 2843,
+      "ctr": 9.71,
+      "cost": 79.9,
+      "avgCpc": 0.29
+    },
+    {
+      "segment": "就業",
+      "clicks": 65,
+      "impressions": 1273,
+      "ctr": 5.11,
+      "cost": 31.22,
+      "avgCpc": 0.48
+    },
+    {
+      "segment": "即將或剛從大專院校畢業",
+      "clicks": 1,
+      "impressions": 31,
+      "ctr": 3.23,
+      "cost": 0.29,
+      "avgCpc": 0.29
+    },
+    {
+      "segment": "換工作",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 9.09,
+      "cost": 0.04,
+      "avgCpc": 0.04
+    },
+    {
+      "segment": "創業",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    },
+    {
+      "segment": "搜尋使用者",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "cost": 0,
+      "avgCpc": 0
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "行銷研究所",
+      "clicks": 685,
+      "impressions": 11420,
+      "ctr": 6,
+      "cost": 10275,
+      "avgCpc": 15,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷碩士",
+      "clicks": 540,
+      "impressions": 9310,
+      "ctr": 5.8,
+      "cost": 7992,
+      "avgCpc": 14.8,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷所",
+      "clicks": 412,
+      "impressions": 7480,
+      "ctr": 5.51,
+      "cost": 5974,
+      "avgCpc": 14.5,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷相關研究所",
+      "clicks": 368,
+      "impressions": 7210,
+      "ctr": 5.1,
+      "cost": 5226,
+      "avgCpc": 14.2,
+      "matchType": "廣泛比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷研究所推薦",
+      "clicks": 518,
+      "impressions": 7850,
+      "ctr": 6.6,
+      "cost": 8184,
+      "avgCpc": 15.8,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷研究所排名",
+      "clicks": 492,
+      "impressions": 8200,
+      "ctr": 6,
+      "cost": 7577,
+      "avgCpc": 15.4,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "全台行銷研究所",
+      "clicks": 286,
+      "impressions": 5610,
+      "ctr": 5.1,
+      "cost": 3975,
+      "avgCpc": 13.9,
+      "matchType": "廣泛比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "台灣行銷研究所",
+      "clicks": 315,
+      "impressions": 6180,
+      "ctr": 5.1,
+      "cost": 4442,
+      "avgCpc": 14.1,
+      "matchType": "廣泛比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷研究所列表",
+      "clicks": 244,
+      "impressions": 4780,
+      "ctr": 5.1,
+      "cost": 3318,
+      "avgCpc": 13.6,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷研究所懶人包",
+      "clicks": 394,
+      "impressions": 6060,
+      "ctr": 6.5,
+      "cost": 5831,
+      "avgCpc": 14.8,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "商管研究所行銷",
+      "clicks": 262,
+      "impressions": 5340,
+      "ctr": 4.91,
+      "cost": 3668,
+      "avgCpc": 14,
+      "matchType": "廣泛比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷碩士班",
+      "clicks": 338,
+      "impressions": 5930,
+      "ctr": 5.7,
+      "cost": 4969,
+      "avgCpc": 14.7,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷管理研究所",
+      "clicks": 382,
+      "impressions": 6820,
+      "ctr": 5.6,
+      "cost": 5654,
+      "avgCpc": 14.8,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷管理碩士班",
+      "clicks": 274,
+      "impressions": 5170,
+      "ctr": 5.3,
+      "cost": 3946,
+      "avgCpc": 14.4,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行銷系研究所",
+      "clicks": 228,
+      "impressions": 4650,
+      "ctr": 4.9,
+      "cost": 3124,
+      "avgCpc": 13.7,
+      "matchType": "廣泛比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "台中商管研究所",
+      "clicks": 312,
+      "impressions": 5120,
+      "ctr": 6.09,
+      "cost": 4618,
+      "avgCpc": 14.8,
+      "matchType": "詞組比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "台中行銷研究所",
+      "clicks": 464,
+      "impressions": 6350,
+      "ctr": 7.31,
+      "cost": 7238,
+      "avgCpc": 15.6,
+      "matchType": "完全比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "行研所",
+      "clicks": 198,
+      "impressions": 3740,
+      "ctr": 5.29,
+      "cost": 2653,
+      "avgCpc": 13.4,
+      "matchType": "完全比對",
+      "category": "研究所資訊探索"
+    },
+    {
+      "keyword": "逢甲",
+      "clicks": 410,
+      "impressions": 8920,
+      "ctr": 4.6,
+      "cost": 5125,
+      "avgCpc": 12.5,
+      "matchType": "廣泛比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲大學",
+      "clicks": 525,
+      "impressions": 9540,
+      "ctr": 5.5,
+      "cost": 6825,
+      "avgCpc": 13,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "FCU",
+      "clicks": 268,
+      "impressions": 5820,
+      "ctr": 4.6,
+      "cost": 3270,
+      "avgCpc": 12.2,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲大學全球行銷碩士班",
+      "clicks": 894,
+      "impressions": 9210,
+      "ctr": 9.71,
+      "cost": 14483,
+      "avgCpc": 16.2,
+      "matchType": "完全比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲全球行銷碩士班",
+      "clicks": 762,
+      "impressions": 8190,
+      "ctr": 9.3,
+      "cost": 12192,
+      "avgCpc": 16,
+      "matchType": "完全比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲大學行銷研究所",
+      "clicks": 648,
+      "impressions": 7360,
+      "ctr": 8.8,
+      "cost": 10238,
+      "avgCpc": 15.8,
+      "matchType": "完全比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲行銷研究所",
+      "clicks": 715,
+      "impressions": 8030,
+      "ctr": 8.9,
+      "cost": 11369,
+      "avgCpc": 15.9,
+      "matchType": "完全比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲行銷碩士",
+      "clicks": 512,
+      "impressions": 6170,
+      "ctr": 8.3,
+      "cost": 7936,
+      "avgCpc": 15.5,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲行銷",
+      "clicks": 486,
+      "impressions": 6940,
+      "ctr": 7,
+      "cost": 7096,
+      "avgCpc": 14.6,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲碩士",
+      "clicks": 342,
+      "impressions": 5700,
+      "ctr": 6,
+      "cost": 4788,
+      "avgCpc": 14,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲研究所",
+      "clicks": 438,
+      "impressions": 7180,
+      "ctr": 6.1,
+      "cost": 6263,
+      "avgCpc": 14.3,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲商學院",
+      "clicks": 294,
+      "impressions": 5340,
+      "ctr": 5.51,
+      "cost": 4057,
+      "avgCpc": 13.8,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "全球行銷碩士班",
+      "clicks": 586,
+      "impressions": 6980,
+      "ctr": 8.4,
+      "cost": 9259,
+      "avgCpc": 15.8,
+      "matchType": "完全比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "全球行銷研究所",
+      "clicks": 472,
+      "impressions": 5900,
+      "ctr": 8,
+      "cost": 7269,
+      "avgCpc": 15.4,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "全球行銷",
+      "clicks": 356,
+      "impressions": 6240,
+      "ctr": 5.71,
+      "cost": 5055,
+      "avgCpc": 14.2,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "Global Marketing",
+      "clicks": 284,
+      "impressions": 5360,
+      "ctr": 5.3,
+      "cost": 4232,
+      "avgCpc": 14.9,
+      "matchType": "詞組比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "FCU Global Marketing",
+      "clicks": 318,
+      "impressions": 3610,
+      "ctr": 8.81,
+      "cost": 4897,
+      "avgCpc": 15.4,
+      "matchType": "完全比對",
+      "category": "特定系所資訊搜尋"
+    },
+    {
+      "keyword": "逢甲 AACSB",
+      "clicks": 295,
+      "impressions": 4150,
+      "ctr": 7.11,
+      "cost": 4307,
+      "avgCpc": 14.6,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲國際雙聯",
+      "clicks": 412,
+      "impressions": 5280,
+      "ctr": 7.8,
+      "cost": 6386,
+      "avgCpc": 15.5,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷國際雙聯",
+      "clicks": 386,
+      "impressions": 4380,
+      "ctr": 8.81,
+      "cost": 6176,
+      "avgCpc": 16,
+      "matchType": "完全比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷產學",
+      "clicks": 324,
+      "impressions": 4150,
+      "ctr": 7.81,
+      "cost": 4990,
+      "avgCpc": 15.4,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷實習",
+      "clicks": 298,
+      "impressions": 3920,
+      "ctr": 7.6,
+      "cost": 4470,
+      "avgCpc": 15,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲行銷師資",
+      "clicks": 276,
+      "impressions": 3890,
+      "ctr": 7.1,
+      "cost": 4030,
+      "avgCpc": 14.6,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷師資",
+      "clicks": 262,
+      "impressions": 3320,
+      "ctr": 7.89,
+      "cost": 3982,
+      "avgCpc": 15.2,
+      "matchType": "完全比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷課程配當",
+      "clicks": 248,
+      "impressions": 3220,
+      "ctr": 7.7,
+      "cost": 3745,
+      "avgCpc": 15.1,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷課程特色",
+      "clicks": 314,
+      "impressions": 3970,
+      "ctr": 7.91,
+      "cost": 4804,
+      "avgCpc": 15.3,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲海外交換",
+      "clicks": 336,
+      "impressions": 4940,
+      "ctr": 6.8,
+      "cost": 4872,
+      "avgCpc": 14.5,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲行銷出路",
+      "clicks": 378,
+      "impressions": 5110,
+      "ctr": 7.4,
+      "cost": 5670,
+      "avgCpc": 15,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲EMI碩士",
+      "clicks": 254,
+      "impressions": 3480,
+      "ctr": 7.3,
+      "cost": 3861,
+      "avgCpc": 15.2,
+      "matchType": "完全比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷特色",
+      "clicks": 308,
+      "impressions": 3950,
+      "ctr": 7.8,
+      "cost": 4682,
+      "avgCpc": 15.2,
+      "matchType": "詞組比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷畢業門檻",
+      "clicks": 292,
+      "impressions": 3650,
+      "ctr": 8,
+      "cost": 4497,
+      "avgCpc": 15.4,
+      "matchType": "完全比對",
+      "category": "系所特色與報考條件評估"
+    },
+    {
+      "keyword": "逢甲全球行銷英文畢業門檻",
+      "clicks": 268,
+      "impressions": 3270,
+      "ctr": 8.2,
+      "cost": 4181,
+      "avgCpc": 15.6,
+      "matchType": "完全比對",
+      "category": "系所特色與報考條件評估"
+    }
+  ],
+  "headlines": [
+    {
+      "text": "逢甲大學全球行銷碩士班",
+      "type": "headline",
+      "clicks": 2480,
+      "impressions": 32600,
+      "ctr": 7.61,
+      "cost": 38440,
+      "avgCpc": 15.5,
+      "rating": "最佳",
+      "category": "品牌識別與核心定位"
+    },
+    {
+      "text": "逢甲全球行銷碩士｜產學共創",
+      "type": "headline",
+      "clicks": 2140,
+      "impressions": 29300,
+      "ctr": 7.3,
+      "cost": 32528,
+      "avgCpc": 15.2,
+      "rating": "最佳",
+      "category": "品牌識別與核心定位"
+    },
+    {
+      "text": "Global Marketing 全球行銷碩士",
+      "type": "headline",
+      "clicks": 1620,
+      "impressions": 24900,
+      "ctr": 6.51,
+      "cost": 24462,
+      "avgCpc": 15.1,
+      "rating": "良好",
+      "category": "品牌識別與核心定位"
+    },
+    {
+      "text": "高階經理人親授｜解鎖行銷密碼",
+      "type": "headline",
+      "clicks": 1985,
+      "impressions": 27950,
+      "ctr": 7.1,
+      "cost": 29974,
+      "avgCpc": 15.1,
+      "rating": "最佳",
+      "category": "實戰教學與產學特色"
+    },
+    {
+      "text": "學行銷不只理論，更要動手解題",
+      "type": "headline",
+      "clicks": 1840,
+      "impressions": 26660,
+      "ctr": 6.9,
+      "cost": 27600,
+      "avgCpc": 15,
+      "rating": "最佳",
+      "category": "實戰教學與產學特色"
+    },
+    {
+      "text": "企業×師資×學生共創行銷新解方",
+      "type": "headline",
+      "clicks": 1520,
+      "impressions": 23750,
+      "ctr": 6.4,
+      "cost": 22648,
+      "avgCpc": 14.9,
+      "rating": "良好",
+      "category": "實戰教學與產學特色"
+    },
+    {
+      "text": "把企業真實案例變你的實戰履歷",
+      "type": "headline",
+      "clicks": 1790,
+      "impressions": 25570,
+      "ctr": 7,
+      "cost": 27208,
+      "avgCpc": 15.2,
+      "rating": "最佳",
+      "category": "實戰教學與產學特色"
+    },
+    {
+      "text": "打造具識別度的產學共學平台",
+      "type": "headline",
+      "clicks": 1180,
+      "impressions": 20340,
+      "ctr": 5.8,
+      "cost": 17346,
+      "avgCpc": 14.7,
+      "rating": "良好",
+      "category": "實戰教學與產學特色"
+    },
+    {
+      "text": "從品牌定位到溝通，直擊第一線",
+      "type": "headline",
+      "clicks": 1340,
+      "impressions": 21960,
+      "ctr": 6.1,
+      "cost": 19966,
+      "avgCpc": 14.9,
+      "rating": "良好",
+      "category": "實戰教學與產學特色"
+    },
+    {
+      "text": "逢甲×英國Essex大學1+1雙聯",
+      "type": "headline",
+      "clicks": 2210,
+      "impressions": 29460,
+      "ctr": 7.5,
+      "cost": 34476,
+      "avgCpc": 15.6,
+      "rating": "最佳",
+      "category": "國際視野與雙聯優勢"
+    },
+    {
+      "text": "培養具備全球移動力的行銷人才",
+      "type": "headline",
+      "clicks": 1460,
+      "impressions": 23170,
+      "ctr": 6.3,
+      "cost": 21754,
+      "avgCpc": 14.9,
+      "rating": "良好",
+      "category": "國際視野與雙聯優勢"
+    },
+    {
+      "text": "接軌國際舞台，拓展全球行銷力",
+      "type": "headline",
+      "clicks": 1295,
+      "impressions": 21230,
+      "ctr": 6.1,
+      "cost": 19166,
+      "avgCpc": 14.8,
+      "rating": "良好",
+      "category": "國際視野與雙聯優勢"
+    },
+    {
+      "text": "走訪奧美與Apple，洞察頂尖品牌",
+      "type": "headline",
+      "clicks": 2065,
+      "impressions": 28280,
+      "ctr": 7.3,
+      "cost": 31595,
+      "avgCpc": 15.3,
+      "rating": "最佳",
+      "category": "標竿參訪與跨界體驗"
+    },
+    {
+      "text": "當文化成為商品｜挖掘品牌DNA",
+      "type": "headline",
+      "clicks": 1240,
+      "impressions": 20660,
+      "ctr": 6,
+      "cost": 18228,
+      "avgCpc": 14.7,
+      "rating": "良好",
+      "category": "標竿參訪與跨界體驗"
+    },
+    {
+      "text": "跨界美學與文創，激發創意火花",
+      "type": "headline",
+      "clicks": 965,
+      "impressions": 18200,
+      "ctr": 5.3,
+      "cost": 13993,
+      "avgCpc": 14.5,
+      "rating": "低",
+      "category": "標竿參訪與跨界體驗"
+    }
+  ],
+  "descriptions": [
+    {
+      "text": "由總經理、高階經理人與教師攜手打造，透過解決企業真實行銷問題，培養你的全球職場能耐",
+      "type": "description",
+      "clicks": 5240,
+      "impressions": 74850,
+      "ctr": 7,
+      "cost": 79648,
+      "avgCpc": 15.2,
+      "rating": "最佳",
+      "category": "實戰教學與產學特色"
+    },
+    {
+      "text": "逢甲行銷攜手英國Essex大學1+1國際雙聯，結合本土洞察與國際視野，解鎖全球移動就業力",
+      "type": "description",
+      "clicks": 4680,
+      "impressions": 67820,
+      "ctr": 6.9,
+      "cost": 72072,
+      "avgCpc": 15.4,
+      "rating": "最佳",
+      "category": "國際視野與雙聯優勢"
+    },
+    {
+      "text": "走訪奧美、Apple與奇美博物館，從標竿企業與文創美學體驗中，深度挖掘品牌定位與行銷DNA",
+      "type": "description",
+      "clicks": 3890,
+      "impressions": 59840,
+      "ctr": 6.5,
+      "cost": 58739,
+      "avgCpc": 15.1,
+      "rating": "最佳",
+      "category": "標竿參訪與跨界體驗"
+    },
+    {
+      "text": "學行銷不只學理論，更要動手做！企業、師資與學生三方共創，為你解開真正管用的行銷密碼",
+      "type": "description",
+      "clicks": 3120,
+      "impressions": 51140,
+      "ctr": 6.1,
+      "cost": 46488,
+      "avgCpc": 14.9,
+      "rating": "良好",
+      "category": "實戰教學與產學特色"
+    }
+  ],
+  "campaignGoal": "增加點擊&曝光",
+  "targetScope": "全世界/英文、繁體中文、簡體中文",
+  "budget": "50",
+  "campaignDates": "12/11(五)–12/15(二)"
+}

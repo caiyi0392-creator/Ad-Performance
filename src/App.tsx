@@ -19,7 +19,7 @@ import { ImportManager } from './components/ImportManager';
 import { KeywordsTable } from './components/KeywordsTable';
 import { PerformanceOverview } from './components/PerformanceOverview';
 import { ScheduleHeatmap } from './components/ScheduleHeatmap';
-import { SAMPLE_ADS_DATASET } from './data/sampleAdsData';
+import { EMPTY_ADS_DATASET, SAMPLE_ADS_DATASET } from './data/sampleAdsData';
 import type { ActiveView, AdsDataset, ParseResult, SectionKey } from './types/ads';
 import { formatTimestamp, getOverallSummary } from './utils/formatters';
 
@@ -31,26 +31,6 @@ const AUDIENCE_SWAP_REVISION_KEY = 'admetrics_audience_swap_row5_v1';
 const AUDIENCE_SWAP_SEARCH_ENTREPRENEUR_KEY = 'admetrics_audience_swap_search_entrepreneur_v1';
 const AUDIENCE_SWAP_ROW5_ENTREPRENEUR_V2_KEY = 'admetrics_audience_swap_row5_entrepreneur_v2';
 const AUDIENCE_SWAP_SEARCH_ENTREPRENEUR_V2_KEY = 'admetrics_audience_swap_search_entrepreneur_v2';
-
-const EMPTY_DATASET: AdsDataset = {
-  reportTitle: '逢甲大學全球行銷碩士班 Google Ads 成效報表',
-  dateRange: '未設定日期區間',
-  currency: 'NT$',
-  isSample: false,
-  lastUpdated: new Date().toISOString(),
-  sectionUpdatedAt: {},
-  daily: [],
-  channels: [],
-  devices: [],
-  schedule: [],
-  gender: [],
-  age: [],
-  audiencePerformance: [],
-  audienceSegments: [],
-  keywords: [],
-  headlines: [],
-  descriptions: [],
-};
 
 const NAV_ITEMS: { id: ActiveView; label: string; icon: typeof BarChart3 }[] = [
   { id: 'home', label: '基本設定', icon: SlidersHorizontal },
@@ -219,6 +199,10 @@ function loadInitialDataset(): AdsDataset {
       return {
         ...parsed,
         reportTitle: cleanedTitle,
+        campaignGoal: parsed.campaignGoal ?? SAMPLE_ADS_DATASET.campaignGoal ?? '',
+        targetScope: parsed.targetScope ?? SAMPLE_ADS_DATASET.targetScope ?? '',
+        budget: parsed.budget ?? SAMPLE_ADS_DATASET.budget ?? '',
+        campaignDates: parsed.campaignDates ?? SAMPLE_ADS_DATASET.campaignDates ?? '',
         audiencePerformance: resolvedPerformance,
         audienceSegments: resolvedSegments,
       };
@@ -234,9 +218,7 @@ export default function App() {
   const [defaultSampleDataset, setDefaultSampleDataset] = useState<AdsDataset>(
     () => loadLocalCustomSample() ?? SAMPLE_ADS_DATASET
   );
-  const [hasCustomSample, setHasCustomSample] = useState<boolean>(
-    () => loadLocalCustomSample() !== null
-  );
+  const [hasCustomSample, setHasCustomSample] = useState<boolean>(true);
   const [activeView, setActiveView] = useState<ActiveView>('home');
   const [focusedUploadSection, setFocusedUploadSection] = useState<SectionKey | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -434,7 +416,18 @@ export default function App() {
   };
 
   const handleUpdateMeta = (
-    patch: Partial<Pick<AdsDataset, 'reportTitle' | 'dateRange' | 'currency'>>
+    patch: Partial<
+      Pick<
+        AdsDataset,
+        | 'reportTitle'
+        | 'dateRange'
+        | 'currency'
+        | 'campaignGoal'
+        | 'targetScope'
+        | 'budget'
+        | 'campaignDates'
+      >
+    >
   ) => {
     setDataset((prev) => ({
       ...prev,
@@ -682,7 +675,14 @@ export default function App() {
 
           {/* Active View Content — Each navigation button opens its own dedicated view */}
           {activeView === 'home' && (
-            <HomeOverview onNavigate={handleSelectNav} />
+            <HomeOverview
+              campaignGoal={dataset.campaignGoal ?? ''}
+              targetScope={dataset.targetScope ?? ''}
+              budget={dataset.budget ?? ''}
+              campaignDates={dataset.campaignDates ?? ''}
+              onUpdateSpecs={handleUpdateMeta}
+              onNavigate={handleSelectNav}
+            />
           )}
 
           {activeView === 'overview' && (
@@ -753,7 +753,7 @@ export default function App() {
               }
               onClearAll={() =>
                 setDataset({
-                  ...EMPTY_DATASET,
+                  ...EMPTY_ADS_DATASET,
                   lastUpdated: new Date().toISOString(),
                 })
               }
