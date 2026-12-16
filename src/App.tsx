@@ -32,6 +32,7 @@ const AUDIENCE_SWAP_SEARCH_ENTREPRENEUR_KEY = 'admetrics_audience_swap_search_en
 const AUDIENCE_SWAP_ROW5_ENTREPRENEUR_V2_KEY = 'admetrics_audience_swap_row5_entrepreneur_v2';
 const AUDIENCE_SWAP_SEARCH_ENTREPRENEUR_V2_KEY = 'admetrics_audience_swap_search_entrepreneur_v2';
 const BUDGET_150_REVISION_KEY = 'admetrics_budget_150_v1';
+const AUDIENCE_SEGMENTS_OTHER_REVISION_KEY = 'admetrics_audience_segments_other_v1';
 
 const NAV_ITEMS: { id: ActiveView; label: string; icon: typeof BarChart3 }[] = [
   { id: 'home', label: '基本設定', icon: SlidersHorizontal },
@@ -197,6 +198,21 @@ function loadInitialDataset(): AdsDataset {
         };
         swapByNames(resolvedSegments);
         swapByNames(resolvedPerformance);
+      }
+
+      if (!window.localStorage.getItem(AUDIENCE_SEGMENTS_OTHER_REVISION_KEY)) {
+        window.localStorage.setItem(AUDIENCE_SEGMENTS_OTHER_REVISION_KEY, 'applied');
+        const hasOther = resolvedSegments.some((s) => s.segment.trim() === '其他');
+        if (!hasOther) {
+          resolvedSegments.push({
+            segment: '其他',
+            clicks: 27,
+            impressions: 593,
+            ctr: 4.55,
+            cost: 0,
+            avgCpc: 0,
+          });
+        }
       }
 
       // Apply requested FCU headlines, descriptions, and categorized keywords once
