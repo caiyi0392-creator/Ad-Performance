@@ -154,7 +154,13 @@ export function KeywordsTable({
           {groupedSections.map((group) => (
             <div key={group.title}>
               <div className="flex items-baseline gap-2 pb-2.5 border-b border-slate-100">
-                <h3 className="text-xs font-semibold text-slate-800">{group.title}</h3>
+                <h3 className="text-xs font-semibold text-slate-800">
+                  {group.title === '研究所資訊探索'
+                    ? `${group.title}（間接相關）`
+                    : group.title === '特定系所資訊搜尋'
+                      ? `${group.title}（直接相關）`
+                      : group.title}
+                </h3>
                 <span className="text-[11px] font-mono tabular-nums text-slate-400 ml-auto">
                   {group.items.length} 組
                 </span>

@@ -188,6 +188,10 @@ export function AdCopySection({
             </div>
           </div>
 
+          <p className="text-xs text-slate-500 leading-relaxed">
+            品牌識別與核心定位｜實戰教學與產學特色｜國際視野與雙聯優勢｜標竿參訪與跨界體驗
+          </p>
+
           {/* Dynamic Headline Category Shortcut Buttons */}
           {activeTab === 'headlines' && headlines.length > 0 && dynamicHeadlineCategories.length > 0 && (
             <div
