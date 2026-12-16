@@ -56,7 +56,10 @@ function loadLocalCustomSample(): AdsDataset | null {
         ...parsed,
         budget: fixBudget ? '150' : parsed.budget,
         audiencePerformance: Array.isArray(parsed.audiencePerformance)
-          ? parsed.audiencePerformance
+          ? parsed.audiencePerformance.map((item) => ({
+              ...item,
+              segment: item.segment.replace('拓展廣告群組合', '拓展廣告群組與'),
+            }))
           : [],
         audienceSegments: Array.isArray(parsed.audienceSegments)
           ? parsed.audienceSegments
@@ -89,7 +92,10 @@ function loadInitialDataset(): AdsDataset {
           ? 'Google Ads 廣告成效報表'
           : parsed.reportTitle;
       const resolvedPerformance = Array.isArray(parsed.audiencePerformance)
-        ? [...parsed.audiencePerformance]
+        ? parsed.audiencePerformance.map((item) => ({
+            ...item,
+            segment: item.segment.replace('拓展廣告群組合', '拓展廣告群組與'),
+          }))
         : [];
       const legacyAnalysis = Array.isArray(
         (parsed as unknown as { audienceAnalysis?: AdsDataset['audienceSegments'] }).audienceAnalysis
