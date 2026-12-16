@@ -1,0 +1,6 @@
+{
+  "name": "AdMetrics 個人廣告成效分析",
+  "description": "匯入 Google Ads 報表資料，即時視覺化廣告成效、管道、裝置分布、顯示時段、目標客層、搜尋關鍵字與廣告文案表現。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
