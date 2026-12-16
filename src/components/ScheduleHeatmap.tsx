@@ -10,7 +10,7 @@ interface ScheduleHeatmapProps {
   onRequestUpload: (section: SectionKey) => void;
 }
 
-type HeatmapMetric = 'clicks' | 'impressions' | 'ctr' | 'cost';
+type HeatmapMetric = 'clicks' | 'impressions' | 'ctr';
 
 const HOURS = Array.from({ length: 24 }, (_, i) => i);
 
@@ -60,13 +60,11 @@ export function ScheduleHeatmap({
   const metricLabel = (m: HeatmapMetric) => {
     if (m === 'clicks') return '點擊';
     if (m === 'impressions') return '曝光';
-    if (m === 'ctr') return '點閱率';
-    return '費用';
+    return '點閱率';
   };
 
   const formatMetricVal = (m: HeatmapMetric, val: number) => {
     if (m === 'ctr') return formatPercent(val);
-    if (m === 'cost') return formatCurrency(val, currency);
     return formatNumber(val);
   };
 
@@ -83,7 +81,7 @@ export function ScheduleHeatmap({
         </div>
 
         <div className="inline-flex items-center gap-1 p-1 bg-slate-100 rounded-lg self-start">
-          {(['clicks', 'impressions', 'ctr', 'cost'] as HeatmapMetric[]).map((m) => (
+          {(['clicks', 'impressions', 'ctr'] as HeatmapMetric[]).map((m) => (
             <button
               key={m}
               type="button"
